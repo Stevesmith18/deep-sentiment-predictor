@@ -1,0 +1,6 @@
+{
+  "name": "Deep Sentiment Predictor",
+  "description": "Full-stack sentiment analysis platform with secure user registration, login, Gemini-powered analysis, and persistent prediction history.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
