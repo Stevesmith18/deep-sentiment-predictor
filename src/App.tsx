@@ -377,7 +377,7 @@ export default function App() {
                 <div className="flex flex-wrap items-center gap-2 text-xs font-mono text-slate-300">
                   <span className="px-2 py-1 bg-slate-900 border border-slate-700 rounded text-violet-400 font-bold">User Interface</span>
                   <ArrowRight className="w-3.5 h-3.5 text-slate-500" />
-                  <span className="px-2 py-1 bg-slate-900 border border-slate-700 rounded text-amber-400 font-bold">JWT Auth Session</span>
+                  <span className="px-2 py-1 bg-slate-900 border border-slate-700 rounded text-amber-400 font-bold">Login Session</span>
                   <ArrowRight className="w-3.5 h-3.5 text-slate-500" />
                   <span className="px-2 py-1 bg-slate-900 border border-slate-700 rounded text-emerald-400 font-bold">Gemini Sentiment</span>
                   <ArrowRight className="w-3.5 h-3.5 text-slate-500" />
