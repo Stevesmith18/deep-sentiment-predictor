@@ -179,14 +179,11 @@ export default function App() {
     setIsAnalyzing(true);
     setAnalysisResult(null);
 
-    // Animating the deep learning training / processing pipeline
+    // Progress messages shown while the request is prepared and sent
     const steps = [
-      'Tokenizing input text sequences...',
-      'Mapping words to high-dimensional embeddings...',
-      'Running Bidirectional LSTM gate calculations...',
-      'DeepSentiDB user collection mapping checked...',
-      'Invoking server-side Gemini semantic reasoning...',
-      'Compiling final classification confidence...'
+      'Preparing your review...',
+      'Sending it to the classifier...',
+      'Waiting for the result...'
     ];
 
     for (let i = 0; i < steps.length; i++) {
@@ -304,7 +301,7 @@ export default function App() {
                 DeepSentiDB
               </h1>
               <p className="text-[10px] uppercase tracking-widest text-indigo-400 font-semibold">
-                Sentiment LSTM Classifier
+                Sentiment Classifier
               </p>
             </div>
           </div>
@@ -382,7 +379,7 @@ export default function App() {
                   <ArrowRight className="w-3.5 h-3.5 text-slate-500" />
                   <span className="px-2 py-1 bg-slate-900 border border-slate-700 rounded text-amber-400 font-bold">JWT Auth Session</span>
                   <ArrowRight className="w-3.5 h-3.5 text-slate-500" />
-                  <span className="px-2 py-1 bg-slate-900 border border-slate-700 rounded text-emerald-400 font-bold">Gemini Sentiment (LSTM Mode)</span>
+                  <span className="px-2 py-1 bg-slate-900 border border-slate-700 rounded text-emerald-400 font-bold">Gemini Sentiment</span>
                   <ArrowRight className="w-3.5 h-3.5 text-slate-500" />
                   <span className="px-2 py-1 bg-slate-900 border border-slate-700 rounded text-sky-400 font-bold">Durable Storage</span>
                 </div>
@@ -462,12 +459,12 @@ export default function App() {
                     Review Sentiment Predictor
                   </h2>
                   <span className="text-[10px] bg-emerald-950 border border-emerald-800/50 text-emerald-400 px-2 py-0.5 rounded-full font-mono font-bold">
-                    LSTM Connected
+                    Gemini with keyword fallback
                   </span>
                 </div>
 
                 <p className="text-xs text-slate-400 leading-relaxed">
-                  Enter review feedback below. The model will parse semantics, evaluate sentiment cues via advanced deep learning structures, and store the resulting prediction document under your account history.
+                  Enter a review below. The app classifies it with Gemini, or with a simple keyword check if Gemini isn’t available, and saves the result to your history.
                 </p>
 
                 <div className="space-y-2">
@@ -514,7 +511,7 @@ export default function App() {
                 </div>
               </div>
 
-              {/* Interactive Neural Pipeline State Loader */}
+              {/* Progress shown while a review is analyzed */}
               {isAnalyzing && (
                 <div className="p-5 bg-slate-900/50 border border-slate-800 rounded-2xl space-y-4">
                   <div className="flex items-center gap-3">
@@ -522,7 +519,7 @@ export default function App() {
                       <Cpu className="w-4 h-4 text-violet-400 animate-spin" />
                     </div>
                     <div className="flex-1">
-                      <p className="text-xs text-slate-500 font-mono">NEURAL PIPELINE CALIBRATION</p>
+                      <p className="text-xs text-slate-500 font-mono">ANALYZING REVIEW</p>
                       <p className="text-sm font-semibold text-slate-200 transition-all">{analysisStep}</p>
                     </div>
                   </div>

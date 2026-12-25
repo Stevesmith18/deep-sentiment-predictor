@@ -197,7 +197,7 @@ app.post('/api/predict', authenticateUser, async (req: express.Request, res: exp
           model: 'gemini-3.5-flash',
           contents: prompt,
           config: {
-            systemInstruction: "You are a state-of-the-art Deep Sentiment analysis classifier (representing a highly optimized LSTM model). Your job is to output sentiment classification in strict JSON format matching the schema.",
+            systemInstruction: "You are a sentiment analysis classifier. Output the sentiment classification in strict JSON format matching the schema.",
             responseMimeType: 'application/json',
             responseSchema: {
               type: Type.OBJECT,

@@ -10,9 +10,9 @@ A web app that labels a review as positive, negative or neutral, explains why, a
 - Charts the share of positive, negative and neutral results
 - Searches and filters the history, and exports it as a CSV file
 
-## A note on the name
+## How predictions work
 
-Some labels in the app mention an LSTM. The project does not contain a trained LSTM model: predictions come from the Gemini API or from the keyword fallback. The confidence score is Gemini's own estimate, or a simple word-count formula in the fallback.
+Predictions come from the Gemini API or from the keyword fallback. The project does not train a model of its own. The confidence score is Gemini's own estimate, or a simple word-count formula in the fallback.
 
 ## Run it
 
